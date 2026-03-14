@@ -8,6 +8,15 @@ StarScript supports custom boss workflows including:
 
 == Relics and Progression ==
 Relic systems can model progression states (for example dormant -> awakened -> corrupted) and tie them to story-driven events and item behavior.
+Advanced relic capabilities include:
+* Active abilities (structure detection, short teleport, effect grants, scene triggers, area scan, summon, lore reveal)
+* Passive held effects (speed/jump/luck/resistance/night vision patterns)
+* Energy/cooldown controls
+* Upgrade paths keyed by story flags
+* Multi-relic synergies and set bonuses
+* Alignment state metadata (for example pure/corrupted)
+* Optional discovery spawn metadata tied to structures
+* Optional slot metadata for loadout constraints
 
 == World and Discovery ==
 Story logic can react to exploration and world signals:
@@ -20,6 +29,8 @@ Use story node style fields and scene effects for presentation:
 * Text speed and placement modes
 * Panel and border styling
 * Overlays, transitions, and screenshake
+* Optional headless node progression with ''show_gui: false''
+* Trigger-first starts with ''auto_start_trigger: true'' on start nodes
 
 == Integration Points ==
 Typical Java integration surfaces:
