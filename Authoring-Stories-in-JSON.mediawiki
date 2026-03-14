@@ -22,13 +22,15 @@ Each node can include:
 * ''triggers''
 * ''on_start'' actions
 * ''requires'' conditions
+* ''show_gui'' (set false for headless/system nodes)
+* ''auto_start_trigger'' (on start node for trigger-first startup)
 
 == Choices ==
 Each choice can include:
 * ''text''
 * ''next'' (target node)
 * ''requires''
-* ''actions''
+* ''actions'' or ''on_choice'' (both are supported)
 
 Weighted branching is supported with ''weighted_outcomes''.
 
@@ -42,6 +44,11 @@ Use requirement expressions to gate choices and nodes, for example:
 * ''flag:quest_started''
 * ''var:reputation>=10''
 
+Text placeholders support:
+* ''{var_name}''
+* ''${var_name}''
+* ''{{var_name}}''
+
 == Triggers ==
 Triggers allow event-driven node progression. Common categories:
 * Player actions (item use/pickup, block interact, crafting)
@@ -49,6 +56,7 @@ Triggers allow event-driven node progression. Common categories:
 * Combat (kill entity, boss kill)
 * Discovery (biome/structure/region enter)
 * Advanced checks (proximity, altitude/depth, health thresholds)
+* Relic flows (relic_use/relic_used, relic_in_inventory, relic_equipped, relic_activate)
 
 == Actions ==
 Common actions include:
@@ -58,6 +66,21 @@ Common actions include:
 * Send messages
 * Play scene effects
 * Spawn custom bosses
+* Relic actions (''give_relic'', ''set_relic_state'', ''set_relic_alignment'', ''relic_activate'')
+
+== Advanced Relic Schema ==
+Relic definitions support optional feature blocks such as:
+* ''abilities'' (detect_structure, grant_effect, trigger_scene, teleport_short, summon_entity, scan_area, reveal_lore)
+* ''passives''
+* ''energy'' and ''cooldown''
+* ''upgrade_paths''
+* ''synergies''
+* ''alignment''
+* ''set'' and ''slot''
+* ''spawn''
+* ''lore_unlock''
+* ''activate_scene''
+* ''modifiers''
 
 == Tips ==
 * Keep node IDs stable and descriptive.
