@@ -30,6 +30,11 @@ Common command groups:
 * ''/story overlay on|off''
 * ''/story edit ...'' (runtime story editor/debug workflow)
 
+== Authoring Notes ==
+* Blueprint command paths are removed from active builds.
+* For trigger-only flows, set node ''show_gui: false'' and use ''auto_start_trigger: true'' on the start node.
+* If a GUI appears unexpectedly, verify the active node id with ''/story progress'' and reload story data.
+
 == Save Slot Model ==
 * Slots are per-player, per-story.
 * Active slot determines where progress is read/written.
