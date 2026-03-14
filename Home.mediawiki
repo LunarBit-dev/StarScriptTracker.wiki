@@ -17,7 +17,8 @@ StarScript is a Fabric mod for building story-driven gameplay in Minecraft using
 * Branching stories with dialogue, choices, triggers, and actions.
 * Save slots per story with persistent player state.
 * Cinematic effects (fade, overlays, screenshake) and GUI customization.
-* Advanced systems (boss phases, relic state flows, discovery-driven progression).
+* Optional no-GUI node flows for trigger-driven/system storytelling.
+* Advanced systems (boss phases, relic abilities/passives, discovery-driven progression).
 
 == Authoring Paths ==
 * '''Data-first''': write story JSON under data packs.
